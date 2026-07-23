@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const API_BASE = "https://mental-health-score-prediction-using-ml-lufe.onrender.com";
+  const API_BASE = "https://mental-health-score-prediction-using-ml-6bpl.onrender.com";
 
   const form = document.getElementById("predict-form");
   const submitBtn = document.getElementById("submit-btn");
